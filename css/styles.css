@@ -408,6 +408,8 @@ section { padding: 3.75rem 0; }
 }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-footer li { margin: 0.3rem 0; }
+.site-footer .social-link { display: inline-flex; align-items: center; gap: 0.45rem; }
+.site-footer .social-link svg { width: 1.05em; height: 1.05em; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .todo-handle { opacity: 0.8; font-size: 0.82rem; }
 
 /* Legal pages */
