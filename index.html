@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vydel — App de tournée pour cabinets infirmiers libéraux (IDEL)</title>
-  <meta name="description" content="Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Ce n’est pas un dossier médical. Essai gratuit de 14 jours.">
+  <meta name="description" content="Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Version bêta limitée, pas un dossier médical : ne saisir que le strict nécessaire. Essai gratuit de 14 jours.">
   <meta name="theme-color" content="#2C7A73">
   <link rel="canonical" href="https://vydel.fr/">
   <link rel="icon" href="images/favicon.ico" sizes="any">
@@ -14,13 +14,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Vydel">
   <meta property="og:title" content="Vydel — App de tournée pour cabinets infirmiers libéraux (IDEL)">
-  <meta property="og:description" content="Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Ce n’est pas un dossier médical. Essai gratuit de 14 jours.">
+  <meta property="og:description" content="Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Version bêta limitée, pas un dossier médical : ne saisir que le strict nécessaire. Essai gratuit de 14 jours.">
   <meta property="og:url" content="https://vydel.fr/">
   <meta property="og:image" content="https://vydel.fr/images/og-image.png">
   <meta property="og:locale" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Vydel — App de tournée pour cabinets infirmiers libéraux (IDEL)">
-  <meta name="twitter:description" content="Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Ce n’est pas un dossier médical. Essai gratuit de 14 jours.">
+  <meta name="twitter:description" content="Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Version bêta limitée, pas un dossier médical : ne saisir que le strict nécessaire. Essai gratuit de 14 jours.">
   <meta name="twitter:image" content="https://vydel.fr/images/og-image.png">
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">
@@ -56,12 +56,19 @@
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "inLanguage": "fr-FR",
-      "description": "Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Ce n’est pas un dossier médical. Essai gratuit de 14 jours.",
+      "description": "Vydel, l’app des cabinets infirmiers libéraux (IDEL) : tournée partagée, transmissions, alertes et ordonnances. Version bêta limitée, pas un dossier médical : ne saisir que le strict nécessaire. Essai gratuit de 14 jours.",
       "offers": {
         "@type": "Offer",
         "price": "14.99",
         "priceCurrency": "EUR",
-        "description": "Par mois et par cabinet, après 14 jours d’essai gratuit"
+        "description": "14,99 EUR par mois et par associé, après 14 jours d’essai gratuit du cabinet",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "14.99",
+          "priceCurrency": "EUR",
+          "billingDuration": "P1M",
+          "description": "Par associé"
+        }
       },
       "publisher": {
         "@id": "https://vydel.fr/#org"
@@ -104,6 +111,12 @@
       </div>
     </section>
 
+    <section class="beta-warning-section" aria-label="Avertissement bêta">
+      <div class="wrap">
+        <div class="beta-warning" role="note"><strong>Version bêta limitée.</strong> Vydel est en cours de développement et n’est pas un dossier médical. Aucun hébergement de données de santé (HDS) n’est revendiqué. N’y saisissez que les informations strictement nécessaires à l’organisation de la tournée&nbsp;; évitez diagnostics, pathologies et détails cliniques non nécessaires. Les transmissions, alertes, ordonnances et photos que vous ajoutez peuvent contenir des données de santé. <a href="confidentialite.html">Confidentialité</a> · <a href="cgu.html">Conditions d’utilisation</a></div>
+      </div>
+    </section>
+
     <section id="fonctions" class="section-alt">
       <div class="wrap">
         <h2>Ce que fait Vydel</h2>
@@ -122,7 +135,7 @@
           <article class="card">
             <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a7 7 0 0 1 7 7v4l1.2 2.4H3.8L5 15v-4a7 7 0 0 1 7-7z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div>
             <h3>Alertes</h3>
-            <p>Une alerte que toute l’équipe doit voir, sans détail clinique.</p>
+            <p>Une alerte courte pour toute l’équipe. N’y mets que le strict nécessaire&nbsp;: son texte peut révéler une information de santé.</p>
           </article>
           <article class="card">
             <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v5h5M10 13h6M10 17h6"/></svg></div>
@@ -141,12 +154,12 @@
           <article class="card">
             <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M9 14.5c1.8 1.4 4.2 1.4 6 0"/></svg></div>
             <h3>Agent Vydel</h3>
-            <p>Le bouton «&nbsp;Agent&nbsp;» ouvre une aide par écrit&nbsp;: tu touches une question (inviter un remplaçant, créer une alerte, une ordonnance qui se termine…) et la réponse s’affiche tout de suite. Cette aide ne lit aucune donnée patient.</p>
+            <p>Le bouton «&nbsp;Agent&nbsp;» ouvre une aide par écrit&nbsp;: tu touches une question (inviter un remplaçant, créer une alerte, une ordonnance qui se termine…) et la réponse s’affiche tout de suite. Cette aide par questions ne lit aucune donnée patient. Ce n’est pas une intelligence artificielle générative&nbsp;: ce sont des textes préparés. Les rappels et le bilan, eux, sont calculés sur ton téléphone à partir des données du cabinet qui s’y trouvent.</p>
           </article>
           <article class="card">
             <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg></div>
             <h3>Dicter une transmission</h3>
-            <p>Dans Transmissions ou en transmission rapide, «&nbsp;🎤 Dicter transmission&nbsp;» écrit ce que tu dis dans le champ. Tu relis et tu corriges le texte avant de l’envoyer&nbsp;: rien ne part tout seul.</p>
+            <p>Dans Transmissions ou en transmission rapide, «&nbsp;🎤 Dicter transmission&nbsp;» écrit ce que tu dis dans le champ. Tu relis et tu corriges le texte avant de l’envoyer&nbsp;: rien ne part tout seul. La reconnaissance vocale est celle de ton appareil ou de ton navigateur&nbsp;: selon l’appareil et ses réglages, le traitement de la voix peut relever de son fournisseur (par exemple Apple ou Google). Évite de dicter des détails de santé non nécessaires.</p>
           </article>
           <article class="card">
             <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v5h5M10 13h6M10 17h6"/></svg></div>
@@ -190,7 +203,7 @@
     <section id="en-action" class="section-alt">
       <div class="wrap">
         <h2>Voir Vydel en action</h2>
-        <p class="intro">Une journée dans l’appli. Les captures montrent des données fictives, sans rien de clinique.</p>
+        <p class="intro">Une journée dans l’appli. Les captures montrent uniquement des données fictives.</p>
         <p class="scroll-hint action-scroll-hint">Fais défiler vers la droite pour voir les écrans.</p>
         <div class="action-gallery">
           <figure>
@@ -330,7 +343,8 @@
             <li>14,99&nbsp;€ par mois et par associé, y compris celui qui a créé le cabinet&nbsp;: son abonnement est celui du cabinet. Après 14&nbsp;jours d’essai gratuit, sans carte bancaire</li>
             <li>Chaque autre associé qui rejoint le cabinet a son propre abonnement&nbsp;: 14,99&nbsp;€ par mois, facturé à part chaque mois, après les 14&nbsp;jours d’essai du cabinet. Chaque associé paie et résilie lui-même son abonnement de 14,99&nbsp;€ par mois, de son côté</li>
             <li>Le remplaçant est gratuit (2 par cabinet), après validation par l’administrateur du cabinet</li>
-            <li>Paiement par carte bancaire sur la page sécurisée de Stripe ; l’accès est débloqué automatiquement, dès que Stripe confirme le paiement</li>
+            <li>Paiement par carte bancaire sur la page de paiement hébergée par Stripe ; l’accès est débloqué automatiquement, dès que Stripe confirme le paiement</li>
+            <li>Abonnement mensuel renouvelé automatiquement chaque mois jusqu’à résiliation&nbsp;; la résiliation prend effet à la fin de la période déjà payée</li>
             <li>Résiliation en ligne, quand tu veux : <a href="resilier.html">résilier mon abonnement</a></li>
           </ul>
           <p class="price-transparency">Le paiement est versé à Orva Labs.</p>
@@ -340,7 +354,7 @@
 
     <section id="vie-privee" class="section-alt privacy-line-section">
       <div class="wrap">
-        <p class="privacy-line">Vydel n’est pas un dossier médical. Rien de clinique dedans. <a href="confidentialite.html">Confidentialité</a></p>
+        <p class="privacy-line">Version bêta limitée, pas un dossier médical, aucun hébergement HDS revendiqué&nbsp;: ne saisis que le strict nécessaire à la tournée. <a href="confidentialite.html">Confidentialité</a></p>
       </div>
     </section>
 
@@ -360,7 +374,7 @@
           </details>
           <details>
             <summary>Comment je paie&nbsp;?</summary>
-            <p>Depuis l’appli, bouton «&nbsp;Souscrire&nbsp;» : tu paies par carte bancaire sur la page sécurisée de Stripe. L’accès est débloqué automatiquement, dès que Stripe confirme le paiement. Tu peux résilier en ligne, sans écrire au SAV, sur la page <a href="resilier.html">Résilier mon abonnement</a>.</p>
+            <p>Depuis l’appli, bouton «&nbsp;Souscrire&nbsp;» : tu paies par carte bancaire sur la page de paiement hébergée par Stripe. L’accès est débloqué automatiquement, dès que Stripe confirme le paiement. Tu peux résilier en ligne, sans écrire au SAV, sur la page <a href="resilier.html">Résilier mon abonnement</a>.</p>
           </details>
           <details>
             <summary>Que se passe-t-il à la fin de l’essai&nbsp;?</summary>
@@ -368,7 +382,11 @@
           </details>
           <details>
             <summary>Qu’est-ce que l’Agent Vydel&nbsp;?</summary>
-            <p>C’est une aide par écrit, dans l’appli&nbsp;: elle répond à des questions pratiques avec des textes préparés, sans lire les données des patients. Le bouton «&nbsp;🎤 Dicter transmission&nbsp;» sert à écrire une transmission à la voix, que tu relis avant de l’envoyer.</p>
+            <p>C’est une aide par écrit, dans l’appli&nbsp;: elle répond à des questions pratiques avec des textes préparés, sans lire les données des patients. Ce n’est pas une intelligence artificielle générative. Les rappels et le bilan sont calculés sur ton téléphone à partir des données du cabinet qui s’y trouvent. Le bouton «&nbsp;🎤 Dicter transmission&nbsp;» utilise la reconnaissance vocale de ton appareil ou de ton navigateur&nbsp;; selon l’appareil et ses réglages, le traitement de la voix peut relever de son fournisseur (par exemple Apple ou Google). Tu relis le texte avant de l’envoyer.</p>
+          </details>
+          <details>
+            <summary>Vydel est-il en version bêta&nbsp;? Et l’hébergement HDS&nbsp;?</summary>
+            <p>Oui, Vydel est proposé en version bêta limitée, en cours de développement. Aucun hébergement de données de santé (HDS) n’est revendiqué et Vydel n’est pas un dossier médical. Ne saisis que les informations strictement nécessaires à l’organisation de la tournée&nbsp;; les transmissions, alertes, ordonnances et photos ajoutées peuvent contenir des données de santé.</p>
           </details>
           <details>
             <summary>Où sont les conditions d’utilisation&nbsp;?</summary>
@@ -403,6 +421,7 @@
         </a>
         <p class="legal-line">Vydel est édité par Orva Labs, Fabien Lavittola EI — SIRET 10959025700019</p>
         <p class="legal-line">Contact&nbsp;: <a href="mailto:contact@vydel.fr">contact@vydel.fr</a></p>
+        <p class="legal-line">Site mis à jour le 17 décembre 2026.</p>
       </div>
       <div>
         <h2>Pages</h2>

@@ -764,3 +764,17 @@ body.has-cover .site-header.is-scrolled {
   }
   .action-scroll-hint { display: none; }
 }
+
+/* Avertissement bêta et dates de mise à jour */
+.beta-warning-section { padding: 1.5rem 0; }
+.beta-warning {
+  background: #fff8e6;
+  border: 1px solid #c4a15a;
+  border-radius: var(--radius-sm);
+  color: #5a4718;
+  padding: 1rem 1.15rem;
+  text-align: left;
+}
+.beta-warning a { color: #5a4718; font-weight: 650; }
+.legal-body .beta-warning { margin: 1rem 0; }
+.legal-updated { font-size: 0.92rem; }

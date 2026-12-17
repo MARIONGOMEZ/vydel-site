@@ -47,24 +47,63 @@
     <div class="wrap">
       <article class="legal-body">
         <h1>Confidentialité</h1>
+        <p class="legal-updated">Dernière mise à jour&nbsp;: 17 décembre 2026.</p>
+        <div class="beta-warning" role="note"><strong>Version bêta limitée.</strong> Vydel est en cours de développement et n’est pas un dossier médical. Aucun hébergement de données de santé (HDS) n’est revendiqué. Ne saisissez dans l’application que les informations strictement nécessaires à l’organisation de la tournée.</div>
 
-        <h2>Ce que Vydel n’est pas</h2>
-        <p>Vydel n’est pas un dossier médical. On n’y range pas de pathologie, de diagnostic ni de note clinique.</p>
+        <h2>Ce que Vydel est, et ce qu’il n’est pas</h2>
+        <p>Vydel sert à organiser et partager la tournée d’un cabinet infirmier libéral&nbsp;: passages, transmissions, alertes, dates d’ordonnances et, si le cabinet les ajoute, photos de documents. Ce n’est pas un dossier médical. Selon ce que les membres du cabinet y écrivent ou y photographient, ces informations peuvent néanmoins révéler des données de santé. Évitez donc diagnostics, pathologies et détails cliniques qui ne sont pas strictement nécessaires à la tournée.</p>
+        <p>Cette page ne revendique ni conformité réglementaire particulière, ni agrément d’hébergement de données de santé (HDS).</p>
+
+        <h2>Rôles</h2>
+        <p>Orva Labs édite Vydel et fournit l’outil, le site vitrine, le serveur d’essai et d’abonnement et le support décrits ci-dessous. Le cabinet et ses membres choisissent les informations saisies, les personnes invitées et la diffusion du code PIN&nbsp;; ils restent responsables de leurs obligations professionnelles, notamment du secret médical, et de ne saisir que le strict nécessaire.</p>
+        <p>Dans le fonctionnement décrit ci-dessous, le contenu du cabinet est chiffré sur les téléphones avec la clé du cabinet avant son partage, et Orva Labs ne reçoit pas cette clé. En revanche, une «&nbsp;Question SAV&nbsp;» envoyée depuis l’application part en clair par e-mail&nbsp;: n’y mettez aucune information de santé ni donnée sensible.</p>
 
         <h2>Le site vitrine vydel.fr</h2>
-        <p>Le site est une page statique. Il ne propose pas de formulaire, ne crée pas de compte et n’envoie pas de données vers un service tiers. L’inscription se fait dans l’application.</p>
-        <p>Ce site ne dépose pas de cookie de suivi. L’hébergeur prévu (GitHub Pages, un service de GitHub, Inc.) peut toutefois enregistrer des journaux techniques de connexion, par exemple une adresse IP, un horodatage ou un navigateur, selon sa propre politique. Orva Labs ne dépose pas, sur ce site, d’outil d’audience.</p>
+        <p>Le site est statique&nbsp;: il ne propose pas de formulaire, ne crée pas de compte et Orva Labs n’y dépose pas d’outil d’audience ni de cookie de suivi. Il est hébergé par GitHub Pages (GitHub, Inc.), qui peut enregistrer des journaux techniques de connexion — par exemple adresse IP, horodatage et navigateur — selon sa propre politique. Les liens vers l’application, Instagram ou la page de résiliation ne transmettent des données au service concerné que si vous les ouvrez.</p>
 
-        <h2>L’application Vydel</h2>
-        <p>L’application est un service distinct du site vitrine.</p>
-        <p>Les données saisies dans l’app peuvent transiter par des services tiers, notamment pour le partage entre les téléphones d’un même cabinet.</p>
-        <p>L’accès sur l’appareil est protégé par un code PIN. Ce code ne garantit pas à lui seul la confidentialité, en particulier si quelqu’un a un accès physique à l’appareil.</p>
-        <p>Si tu envoies une « Question SAV » depuis l’application, ton prénom et ton texte passent par un serveur d’Orva Labs (Cloudflare), qui ne garde pas le texte, puis partent par e-mail, en clair, via Resend, un service d’envoi d’e-mails. L’envoi part d’Irlande, mais les données du compte Resend sont stockées aux États-Unis, et Resend garde l’historique des e-mails envoyés pendant 30 jours. Chaque téléphone peut envoyer au plus 5 retours par jour. N’y écris pas d’information de santé, ni de donnée personnelle sensible.</p>
-        <p>Le paiement de l’abonnement (14,99&nbsp;€ par mois et par associé, y compris celui qui a créé le cabinet, dont l’abonnement est celui du cabinet, payés à Orva Labs) se fait par carte bancaire sur la page de paiement de Stripe. Stripe traite les informations nécessaires au règlement ; Orva Labs ne reçoit pas les numéros de carte. Un serveur d’Orva Labs (Cloudflare) note les dates de l’essai et l’état de l’abonnement, avec un identifiant d’essai tiré au hasard (et, pour chaque associé abonné, un identifiant de place tiré au hasard) : il ne reçoit ni nom, ni patient, ni contenu du cabinet. Pour limiter les abus, seule une empreinte salée de l’adresse IP est gardée, un jour. Le déblocage de l’accès se fait automatiquement, dès que Stripe confirme le paiement. La résiliation se fait en ligne, sur la page <a href="resilier.html">Résilier mon abonnement</a>.</p>
-        <p>Cette page ne fait aucune déclaration de conformité réglementaire, ni d’agrément d’hébergement de données de santé.</p>
+        <h2>Données traitées dans l’application, et pourquoi</h2>
+        <ul>
+          <li><strong>Contenu du cabinet</strong> (passages, fiches, transmissions, messages, alertes, dates d’ordonnances) : pour partager la tournée entre les téléphones du cabinet. Il est chiffré sur le téléphone avant partage (voir «&nbsp;Chiffrement et ses limites&nbsp;»).</li>
+          <li><strong>Photos de documents</strong> ajoutées par le cabinet : pour les rendre accessibles aux membres du cabinet. Elles sont chiffrées sur le téléphone&nbsp;; une copie chiffrée est gardée sur un serveur Cloudflare jusqu’à leur suppression ou leur date d’effacement automatique (fin d’ordonnance ou 90 jours, selon le cas décrit dans les <a href="cgu.html#cgu-photos">conditions d’utilisation</a>).</li>
+          <li><strong>Essai et abonnement</strong> : un serveur d’Orva Labs hébergé chez Cloudflare note les dates de l’essai et l’état de l’abonnement, avec un identifiant d’essai tiré au hasard et, pour chaque associé abonné, un identifiant de place tiré au hasard. Il ne reçoit ni nom de patient ni contenu du cabinet. Pour limiter les abus, seule une empreinte salée de l’adresse IP est gardée un jour.</li>
+          <li><strong>Paiement</strong> : 14,99&nbsp;€ par mois et par associé, payés à Orva Labs par carte bancaire sur la page de paiement hébergée par Stripe. Stripe traite les informations nécessaires au règlement et à la gestion de l’abonnement&nbsp;; Orva Labs ne reçoit pas les numéros de carte. La résiliation se fait en ligne via l’espace client Stripe, depuis la page <a href="resilier.html">Résilier mon abonnement</a>.</li>
+          <li><strong>Support</strong> : si vous envoyez une «&nbsp;Question SAV&nbsp;», votre prénom et votre texte passent par un serveur d’Orva Labs (Cloudflare), qui ne garde pas le texte, puis partent par e-mail en clair via Resend. L’envoi part d’Irlande, les données du compte Resend sont stockées aux États-Unis et Resend garde l’historique des e-mails envoyés pendant 30 jours. Chaque téléphone peut envoyer au plus 5 retours par jour.</li>
+          <li><strong>Carte et guidage</strong> : pour placer un patient sur la carte, l’application envoie l’adresse seule, sans nom, au service de cartographie Photon. «&nbsp;Y aller&nbsp;» transmet l’adresse seule à l’application GPS choisie sur le téléphone.</li>
+          <li><strong>Notifications</strong> : si vous les activez, des identifiants techniques de notification sont utilisés et les notifications passent par les services push d’Apple ou de Google selon le téléphone. Vérifiez l’affichage sur écran verrouillé dans les réglages de votre appareil.</li>
+          <li><strong>Dictée</strong> : «&nbsp;Dicter transmission&nbsp;» utilise la reconnaissance vocale de l’appareil ou du navigateur. Selon l’appareil et ses réglages, le traitement de la voix peut relever de son fournisseur (par exemple Apple ou Google). Relisez le texte avant envoi et évitez de dicter des détails de santé non nécessaires.</li>
+          <li><strong>Agent Vydel</strong> : l’aide par questions affiche des textes préparés et ne lit pas les données des patients&nbsp;; ce n’est pas une intelligence artificielle générative. Les rappels du jour et le bilan sont calculés sur le téléphone à partir des données du cabinet qui s’y trouvent.</li>
+        </ul>
+
+        <h2>Prestataires nommés</h2>
+        <ul>
+          <li><strong>GitHub Pages</strong> (GitHub, Inc.) : hébergement du site vitrine et journaux techniques de connexion.</li>
+          <li><strong>Cloudflare</strong> : serveur d’essai et d’abonnement, relais de la «&nbsp;Question SAV&nbsp;» sans conservation du texte, et stockage des copies chiffrées des photos de documents.</li>
+          <li><strong>Stripe</strong> : page de paiement hébergée, abonnements et espace client de résiliation.</li>
+          <li><strong>Resend</strong> : envoi par e-mail, en clair, des «&nbsp;Questions SAV&nbsp;» (voir ci-dessus).</li>
+          <li><strong>Photon</strong> : géocodage de l’adresse seule, sans nom, pour la carte.</li>
+          <li><strong>Relais MQTT publics HiveMQ, EMQX et Mosquitto</strong>, tant qu’ils sont utilisés : partage entre téléphones du contenu du cabinet sous forme chiffrée. Ces relais publics peuvent voir des métadonnées techniques de connexion (par exemple adresse IP, horaires et taille des messages), mais pas le contenu chiffré sans la clé du cabinet.</li>
+          <li><strong>Apple et Google</strong> : services push de notifications selon le téléphone, et, selon l’appareil et ses réglages, reconnaissance vocale pour la dictée.</li>
+        </ul>
+        <p>Ces prestataires traitent les données selon leurs propres politiques, qui peuvent prévoir des traitements hors de l’Union européenne. Cette page ne fixe pas de durée de conservation à leur place&nbsp;: seules les durées connues et indiquées ci-dessus (empreinte d’adresse IP un jour, historique Resend 30 jours, effacement automatique des photos) sont affirmées.</p>
+
+        <h2>Chiffrement et ses limites</h2>
+        <p>Les fiches, transmissions et messages du cabinet sont chiffrés sur les téléphones (AES-GCM 256 bits) avant partage, et les photos de documents sont chiffrées sur le téléphone avant envoi. Cela protège le contenu visé pendant le partage et le stockage en ligne décrits ci-dessus, sans tout couvrir&nbsp;:</p>
+        <ul>
+          <li>un téléphone déverrouillé dans l’application affiche les données&nbsp;; le code PIN ne garantit pas à lui seul la confidentialité, notamment en cas d’accès physique à l’appareil&nbsp;;</li>
+          <li>la «&nbsp;Question SAV&nbsp;» part en clair, l’adresse seule part vers Photon ou l’application GPS, et la dictée peut relever du fournisseur de l’appareil&nbsp;;</li>
+          <li>les relais et prestataires peuvent voir des métadonnées techniques de connexion&nbsp;;</li>
+          <li>captures d’écran, exports et sauvegardes du téléphone échappent aux effacements automatiques de l’application&nbsp;; protégez-les et supprimez-les quand ils ne sont plus nécessaires&nbsp;;</li>
+          <li>le cabinet est responsable de qui connaît le PIN et de qui reçoit une invitation.</li>
+        </ul>
+
+        <h2>Durées et suppression</h2>
+        <p>Les photos de documents s’effacent automatiquement comme indiqué ci-dessus et une photo supprimée l’est pour le cabinet. À la fin de l’essai ou de l’abonnement, l’export des données reste proposé pendant 30 jours à l’administratrice ou l’administrateur du cabinet, puis l’accès est bloqué et les photos gardées en ligne sont effacées du serveur de stockage&nbsp;; les données chiffrées restent sur les téléphones tant que l’application ou ses données n’y sont pas supprimées. Le détail figure dans les <a href="cgu.html">conditions d’utilisation</a>. Pour une demande de suppression portant sur l’essai, l’abonnement ou un message de support, écrivez à l’adresse de contact ci-dessous.</p>
+
+        <h2>Vos droits</h2>
+        <p>Vous pouvez demander l’accès, la rectification ou l’effacement des données vous concernant, ainsi que, lorsque la loi le prévoit, la limitation du traitement, l’opposition ou la portabilité. Pour le contenu chiffré du cabinet, la correction et la suppression se font d’abord dans l’application par les membres du cabinet, Orva Labs ne recevant pas la clé du cabinet. Pour les autres demandes (essai, abonnement, support, site), écrivez à <a href="mailto:contact@vydel.fr">contact@vydel.fr</a> ou par courrier à Orva Labs, Fabien Lavittola EI, 7 impasse du Coulet, 06340 La Trinité. Vous pouvez aussi saisir la Commission nationale de l’informatique et des libertés (CNIL) si vous estimez que vos droits ne sont pas respectés.</p>
 
         <h2>Contact</h2>
-        <p>Pour une question relative à cette page, tu peux écrire par courrier à Orva Labs, Fabien Lavittola EI, 7 impasse du Coulet, 06340 La Trinité. Tu peux aussi écrire à <a href="mailto:contact@vydel.fr">contact@vydel.fr</a>.</p>
+        <p>Pour une question relative à cette page&nbsp;: <a href="mailto:contact@vydel.fr">contact@vydel.fr</a>, ou par courrier à Orva Labs, Fabien Lavittola EI, 7 impasse du Coulet, 06340 La Trinité.</p>
       </article>
     </div>
   </main>
