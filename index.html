@@ -241,10 +241,10 @@
         <p class="intro">Une journée dans l’appli, avec son fond en dégradé vert profond. La vidéo et les captures montrent uniquement des données et des prénoms fictifs.</p>
         <figure class="demo-video-wrap">
           <div class="action-frame demo-frame">
-            <video id="vydel-demo-video" autoplay muted loop playsinline controls preload="metadata" poster="images/action/01-tournee.svg" width="450" height="800" data-src="video/vydel-demo.mp4" aria-label="Vidéo démo Vydel de 24 secondes : tournée, voix d’accompagnement, transmissions, planning du mois et Agent. Données et prénoms fictifs.">
-            Votre navigateur ne peut pas lire cette vidéo. <a id="vydel-demo-video-link" href="video/vydel-demo.mp4">Ouvrir la vidéo démo Vydel</a>.
-          </video>
-          <p class="demo-video-fallback"><a id="vydel-demo-video-link-2" href="video/vydel-demo.mp4">La vidéo ne démarre pas ? Ouvrir la démo en plein écran</a></p>
+            <video id="vydel-demo-video" autoplay muted loop playsinline controls preload="auto" poster="images/action/01-tournee.svg" width="450" height="800" aria-label="Vidéo démo Vydel de 24 secondes : tournée, voix d’accompagnement, transmissions, planning du mois et Agent. Données et prénoms fictifs.">
+              <source src="video/vydel-demo.mp4" type="video/mp4">
+              Votre navigateur ne peut pas lire cette vidéo. <a href="video/vydel-demo.mp4">Ouvrir la vidéo démo Vydel</a>.
+            </video>
           </div>
           <p class="action-badge-line"><span class="action-badge">Vidéo 24 s · données fictives</span></p>
           <figcaption><strong>Vydel en 24 secondes</strong> Tournée héros, voix qui motive, transmissions par patient, planning du mois et Agent. La vidéo démarre sans le son&nbsp;: active le son avec les contrôles pour la musique douce.</figcaption>
@@ -283,7 +283,7 @@
           </figure>
           <figure>
             <div class="action-frame">
-              <img src="images/action/04-agent-sav.svg" width="780" height="1387" alt="Capture de l’appli Vydel : l’Agent dans la barre du bas, avec Problème / SAV. Données fictives." loading="lazy" decoding="async">
+              <img src="images/action/04-agent-sav.svg" width="780" height="1387" alt="Capture de l’appli Vydel : panneau Agent ouvert au-dessus de la barre du bas, seringue tout à droite, aide écrite, voix d’accueil et Problème / SAV. Données fictives." loading="lazy" decoding="async">
             </div>
             <p class="action-badge-line"><span class="action-badge">Données fictives</span></p>
             <figcaption>
@@ -479,6 +479,5 @@
     </div>
   </footer>
   <script src="js/config.js"></script>
-  <script src="js/demo-video.js?v=2" defer></script>
 </body>
 </html>
