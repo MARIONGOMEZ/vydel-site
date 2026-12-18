@@ -787,3 +787,5 @@ body.has-cover .site-header.is-scrolled {
 .demo-frame video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:var(--teal-soft)}
 .demo-video-wrap figcaption{font-size:.92rem;color:var(--grey);margin-top:.7rem;line-height:1.45}
 .demo-video-wrap figcaption strong{display:block;color:var(--text);font-size:1rem;font-weight:650;margin-bottom:.25rem}
+.demo-video-fallback{margin:.55rem 0 0;font-size:.88rem}
+.demo-video-fallback a{color:var(--teal-dark,#14524b);font-weight:650}
